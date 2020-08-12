@@ -14,4 +14,4 @@ Feel free to fill this wiki!
 
 * APIs
 
-    * [Requests & Responses](https://github.com/setiawanhu/laravel-madeline-proto/wiki/API-Request-&-Responses)
+    * [Requests & Responses](https://github.com/setiawanhu/laravel-madeline-proto/wiki/API-Requests-&-Responses)
