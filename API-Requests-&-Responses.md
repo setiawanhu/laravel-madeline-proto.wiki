@@ -14,7 +14,7 @@ Messages::sendMessage($payload);
 
 ## Responses
 
-All wrapped method returns a [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) instance which wrapping the array response from message api into an "object notated" response. The [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) implements the `Illuminate\Contracts\Support\Arrayable` contract.
+All wrapped method returns a [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) instance which wrapping the array response from Telegram api into an "object notated" response. The [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) implements the `Illuminate\Contracts\Support\Arrayable` contract.
 
 examples:
 
