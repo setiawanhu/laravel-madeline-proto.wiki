@@ -22,7 +22,6 @@ generating `TelegramSession` model for the migration table.
 Then set the relation to the "telegram account owner model", it can be either `HasOne` or `HasMany` relation. Refer to the example below:
 
 ```php
-
 //...
 use App\TelegramSession;
 
