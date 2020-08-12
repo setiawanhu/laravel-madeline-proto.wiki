@@ -11,3 +11,7 @@ Feel free to fill this wiki!
     * [Multiple Account](https://github.com/setiawanhu/laravel-madeline-proto/wiki/Multiple-Telegram-Account)
 
     * [Session Files](https://github.com/setiawanhu/laravel-madeline-proto/wiki/Madeline-Proto-Session-Files)
+
+* APIs
+
+    * [Requests & Responses](https://github.com/setiawanhu/laravel-madeline-proto/wiki/API-Request-&-Responses)
