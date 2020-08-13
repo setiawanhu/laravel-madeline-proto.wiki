@@ -10,7 +10,7 @@ This command will generate the `telegram_session` migration table.
 
 ---
 
-Note: 
+**Note:**
 
 1. The `--model` option is optional if we want to create our own model for the `telegram_session` migration table. This option will 
 generating `TelegramSession` model for the migration table.
@@ -113,3 +113,9 @@ class YourController extends Controller {
     }
 }
 ```
+
+---
+
+**Notes:**
+
+* The factory's get() method can accept `TelegramSession` model or the `TelegramSession` record `id`
