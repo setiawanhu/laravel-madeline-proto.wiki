@@ -114,8 +114,27 @@ class YourController extends Controller {
 }
 ```
 
+If we know the session file name, we can use `make` method:
+
+```php
+//YourController.php
+
+//...
+use Hu\MadelineProto\Factories\MadelineProtoFactory;
+use Hu\MadelineProto\Facades\Factory;
+
+//...
+
+    Factory::make($filename, $config);
+    //or
+    $this->factory->make($filename);
+
+//...
+```
 ---
 
 **Notes:**
 
-* The factory's get() method can accept `TelegramSession` model or the `TelegramSession` record `id`
+* The factory's `get()` method can accept `TelegramSession` model or the `TelegramSession` record `id`.
+
+* If both `get()` and `make()` second argument (`$config`) is not passed, then the `settings` array from the the `telegram.php` config file will be used.
