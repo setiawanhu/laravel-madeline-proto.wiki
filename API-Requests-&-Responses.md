@@ -1,6 +1,6 @@
 ## Requests
 
-For convenience, we may pass a [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) to the first argument which contains the target method payload. It's fields will be sent as payload.
+For convenience, we may pass a [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) to the first argument of all the wrapped object which contains the target method payload. It's fields will be sent as payload.
 
 example:
 
