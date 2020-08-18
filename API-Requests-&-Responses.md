@@ -1,6 +1,6 @@
 ## Requests
 
-For convenience, we may pass a [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) to the first argument of all the wrapped object which contains the target method payload. It's fields will be sent as payload.
+For convenience, we may pass a [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) to the first argument of all the wrapped methods which contains the target method payload. It's fields will be sent as payload.
 
 example:
 
@@ -25,7 +25,7 @@ Messages::sendMessage($payload);
 
 ## Responses
 
-All wrapped method returns a [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) instance which wrapping the array response from Telegram api into an "object notated" response. The [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) implements the `Illuminate\Contracts\Support\Arrayable` contract.
+All wrapped methods return a [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) instance which wrapping the array response from Telegram api into an "object notated" response. The [TelegramObject](https://github.com/setiawanhu/laravel-madeline-proto/blob/master/src/TelegramObject.php) implements the `Illuminate\Contracts\Support\Arrayable` contract.
 
 examples:
 
