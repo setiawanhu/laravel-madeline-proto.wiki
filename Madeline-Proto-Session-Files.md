@@ -1,1 +1,1 @@
-All session files are stored at `storage/app/telegram/` directory as default.
+All session files are stored at `storage/app/telegram/` directory.
