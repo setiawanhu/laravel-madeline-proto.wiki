@@ -135,6 +135,6 @@ use Hu\MadelineProto\Facades\Factory;
 
 **Notes:**
 
-* The factory's `get()` method can accept `TelegramSession` model or the `TelegramSession` record `id`.
+* The factory's `get()` method can accept generated `TelegramSession` model, the generated `TelegramSession` record's `id`, any Model which has `session_file` field, or integer which will be considered as `id` field for defined table from `telegram.php` config file (and of course, the table must have `session_file` field too :smile:).
 
 * If both `get()` and `make()` second argument (`$config`) is not passed, then the `settings` array from the the `telegram.php` config file will be used.
