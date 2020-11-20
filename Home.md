@@ -15,3 +15,7 @@ Feel free to fill this wiki!
 * APIs
 
     * [Requests & Responses](https://github.com/setiawanhu/laravel-madeline-proto/wiki/API-Requests-&-Responses)
+
+* Configurations
+
+    * [Madeline Proto Settings](https://github.com/setiawanhu/laravel-madeline-proto/wiki/Madeline-Proto-Settings)
