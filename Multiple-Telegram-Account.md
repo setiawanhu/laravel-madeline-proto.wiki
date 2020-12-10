@@ -135,7 +135,7 @@ use Hu\MadelineProto\Facades\Factory;
 
 **Notes:**
 
-* The factory's `get()` method can accept one of the followings:
+* The factory's `get()` method can accept one of the followings as first argument:
 
     * The generated `TelegramSession` Model instance,
     * The generated `TelegramSession` record's `id`,
